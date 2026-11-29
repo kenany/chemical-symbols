@@ -1,7 +1,21 @@
-'use strict';
-
-/** @type {string[]} */
-module.exports = [
+/**
+ * Symbols of the chemical elements, ordered by atomic number.
+ *
+ * @remarks
+ * Adding `1` to the index of any symbol gives that element's atomic number.
+ *
+ * @example
+ * ```ts
+ * import { symbols } from 'chemical-symbols';
+ *
+ * symbols[0];
+ * // => 'H'
+ *
+ * symbols.indexOf('Fe') + 1;
+ * // => 26
+ * ```
+ */
+export const symbols: string[] = [
   'H',
   'He',
   'Li',
@@ -119,5 +133,5 @@ module.exports = [
   'Mc',
   'Lv',
   'Ts',
-  'Og'
+  'Og',
 ];
