@@ -4,29 +4,31 @@ Symbols of the chemical elements.
 
 ## Example
 
-``` javascript
-const symbols = require('chemical-symbols');
-// =>[
-// =>  'H',
-// =>  'He',
-// =>  'Li',
-// =>  ...
-// =>  'Lv',
-// =>  'Ts',
-// =>  'Og'
-// =>]
+```javascript
+import { symbols } from 'chemical-symbols';
+
+symbols;
+// => [
+// =>   'H',
+// =>   'He',
+// =>   'Li',
+// =>   ...
+// =>   'Lv',
+// =>   'Ts',
+// =>   'Og'
+// => ]
 ```
 
 ## Installation
 
-``` bash
+```bash
 $ npm install chemical-symbols
 ```
 
 ## API
 
-``` javascript
-const symbols = require('chemical-symbols');
+```javascript
+import { symbols } from 'chemical-symbols';
 ```
 
 ### `symbols`
